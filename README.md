@@ -3,7 +3,7 @@ A word spelling webpage by AI
 
 
 
-二、装到桌面（PWA）
+装到桌面（PWA）
 ------------------
 
 部署到 GitHub Pages 之后：
@@ -15,7 +15,7 @@ A word spelling webpage by AI
 第一次打开会把所有文件缓存下来，之后断网也能正常背词。
 
 
-三、每天怎么用
+每天怎么用
 --------------
 
 首页「今日」：
@@ -44,7 +44,7 @@ A word spelling webpage by AI
 越熟间隔越长，拼错就重新拉回来。
 
 
-四、键盘快捷键（电脑）
+键盘快捷键（电脑）
 --------------------
 
   Enter        拼写模式：检查；翻面后：按推荐评分
@@ -53,7 +53,7 @@ A word spelling webpage by AI
   Esc          结束本轮，回首页
 
 
-五、其它功能
+其它功能
 ------------
 
   · 右上角 太阳/月亮 按钮：切换浅色 / 深色；设置里还能选「跟随系统」
@@ -63,7 +63,7 @@ A word spelling webpage by AI
   · 英美两种拼写都算对，比如 colour / color、organise / organize
 
 
-六、数据与备份
+数据与备份
 --------------
 
 学习进度只保存在当前浏览器里（localStorage），不上传任何服务器。
