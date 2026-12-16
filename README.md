@@ -63,14 +63,6 @@ A word spelling webpage by AI
   · 英美两种拼写都算对，比如 colour / color、organise / organize
 
 
-数据与备份
---------------
-
-学习进度只保存在当前浏览器里（localStorage），不上传任何服务器。
-  · 换手机、换浏览器、清理浏览器数据之前：设置 → 导出，得到一个 .json 文件
-  · 在新设备上：设置 → 导入 这个文件即可恢复
-  · 电脑本地打开和 GitHub Pages 上的进度是分开的（浏览器把它们当两个网站）
-
 数据、备份与多设备同步
 --------------------------
 
@@ -109,7 +101,3 @@ A word spelling webpage by AI
   Allow-Methods 至少 GET, PUT, MKCOL, OPTIONS；
   Allow-Headers 至少 Authorization, Content-Type, If-Match, If-None-Match；
   Expose-Headers 包含 ETag。完整配置示例见「小账本」README 第八节。
-
-安全提示：密码保存在浏览器里，同一个源（同一个域名）下的其他网页脚本能读到。
-用 用户名.github.io/xxx 部署的多个应用属于同一个源；想隔离可以给本应用绑独立子域名。
-建议给同步单独建账号，不要和其他账号共用密码。
