@@ -100,4 +100,4 @@ A word spelling webpage by AI
   nginx 需要：跨域预检（OPTIONS）不要求密码、直接返回 204；
   Allow-Methods 至少 GET, PUT, MKCOL, OPTIONS；
   Allow-Headers 至少 Authorization, Content-Type, If-Match, If-None-Match；
-  Expose-Headers 包含 ETag。完整配置示例见「小账本」README 第八节。
+  Expose-Headers 包含 ETag。
